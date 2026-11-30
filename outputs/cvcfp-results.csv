@@ -1,0 +1,21 @@
+model,plan_id,class,tp,fp,fn,pixel_correct,pixel_total,dimension_abs_error_m,dimension_count
+ConstructMind local extractor (prototype),1,Room pixels,34010,182946,29920,216254,429120,0,0
+ConstructMind local extractor (prototype),10,Room pixels,109737,41634,9689,445477,496800,0,0
+ConstructMind local extractor (prototype),2,Room pixels,77345,35958,37516,410366,483840,0,0
+ConstructMind local extractor (prototype),3,Room pixels,72035,32129,32126,382865,447120,0,0
+ConstructMind local extractor (prototype),4,Room pixels,77108,33138,9077,347305,389520,0,0
+ConstructMind local extractor (prototype),5,Room pixels,53872,89219,45755,381266,516240,0,0
+ConstructMind local extractor (prototype),6,Room pixels,52558,86862,48210,381888,516960,0,0
+ConstructMind local extractor (prototype),7,Room pixels,141821,56040,20878,429962,506880,0,0
+ConstructMind local extractor (prototype),8,Room pixels,34721,186914,30317,214769,432000,0,0
+ConstructMind local extractor (prototype),9,Room pixels,85282,53066,51684,402850,507600,0,0
+ConstructMind local extractor (prototype),IIa_A01001,Room pixels,99470,43592,117565,1306203,1467360,0,0
+ConstructMind local extractor (prototype),IIa_AP3301,Room pixels,113166,19434,213792,1232694,1465920,0,0
+ConstructMind local extractor (prototype),IIa_AP3401,Room pixels,105664,32954,228420,1204546,1465920,0,0
+ConstructMind local extractor (prototype),IIa_AP3601,Room pixels,237083,101622,76947,1287351,1465920,0,0
+ConstructMind local extractor (prototype),IIa_BA0710,Room pixels,135558,19255,235594,1212511,1467360,0,0
+ConstructMind local extractor (prototype),IIa_BK0701,Room pixels,41664,1152,6380,359668,367200,0,0
+ConstructMind local extractor (prototype),IIa_BK0703,Room pixels,38145,2814,3054,361332,367200,0,0
+ConstructMind local extractor (prototype),IIa_BN0802,Room pixels,120707,23483,128133,1314304,1465920,0,0
+ConstructMind local extractor (prototype),IIa_BN0803,Room pixels,226598,54015,39538,1373807,1467360,0,0
+ConstructMind local extractor (prototype),IIa_BN0820,Room pixels,108365,22786,141900,1301234,1465920,0,0

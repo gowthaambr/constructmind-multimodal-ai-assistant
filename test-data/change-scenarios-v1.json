@@ -1,0 +1,48 @@
+{
+  "dataset_version": "1.0.0",
+  "scope": "rectangular room width changes in metric units",
+  "scenarios": [
+    {
+      "id": "absolute-width-easy",
+      "kind": "easy",
+      "initial": {"room": "Living Room", "length_m": 5, "width_m": 4, "floor_rate_inr_m2": 1500},
+      "request": "Set Living Room width to 7 m",
+      "expected": {"room": "living-room", "width_m": 7, "area_m2": 35, "area_delta_m2": 15, "cost_delta_inr": 22500}
+    },
+    {
+      "id": "relative-width-easy",
+      "kind": "easy",
+      "initial": {"room": "Living Room", "length_m": 5, "width_m": 4, "floor_rate_inr_m2": 1500},
+      "request": "Make the Living Room 2 metres wider",
+      "expected": {"room": "living-room", "width_m": 6, "area_m2": 30, "area_delta_m2": 10, "cost_delta_inr": 15000}
+    },
+    {
+      "id": "ambiguous-room",
+      "kind": "ambiguous",
+      "initial": {"rooms": ["Living Room", "Dining Room"]},
+      "request": "Make it wider",
+      "expected": {"proposal": null, "requires_clarification": true}
+    },
+    {
+      "id": "invalid-zero-width",
+      "kind": "invalid",
+      "initial": {"room": "Living Room", "length_m": 5, "width_m": 4},
+      "request": "Set Living Room width to 0 m",
+      "expected": {"parser_proposal": null, "preview_http_status": 422}
+    },
+    {
+      "id": "missing-rate",
+      "kind": "missing-data",
+      "initial": {"room": "Living Room", "length_m": 5, "width_m": 4, "floor_rate_inr_m2": null},
+      "request": "Set Living Room width to 7 m",
+      "expected": {"width_m": 7, "area_delta_m2": 15, "cost_delta": null}
+    },
+    {
+      "id": "upper-dimension-bound",
+      "kind": "boundary",
+      "initial": {"room": "Living Room", "length_m": 1, "width_m": 1},
+      "request": "Set Living Room width to 10001 m",
+      "expected": {"parser_proposal": null, "preview_http_status": 422}
+    }
+  ]
+}
